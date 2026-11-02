@@ -37,7 +37,7 @@ The proposed system is a user and event management system, which will allow soci
 
 ***
 ## MVP Scope
-**Included in MVP"**
+**Included in MVP:**
 * User and Profile Management Subsystem
 * Web Dashboard (Executive Interface)
 * Event Management Subsystem
@@ -45,7 +45,7 @@ The proposed system is a user and event management system, which will allow soci
 
 **Excluded from MVP (future work):**
 * Daily Streak system
-* Built in Coding Challenge Integeration
+* Built in Coding Challenge Integration
 * Leaderboard for coding challenges
 * Achievement Badges
 
