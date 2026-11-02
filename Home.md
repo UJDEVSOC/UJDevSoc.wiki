@@ -6,7 +6,9 @@
 
 ## Project Snapshot
 **Team:** Technical Development Team
+
 **Project Domain:** User management, event management
+
 **Tech Stack:** React, Node.js, Express.js, PostgreSQL
 
 ***
