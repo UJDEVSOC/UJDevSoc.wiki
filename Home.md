@@ -51,23 +51,23 @@ The proposed system is a user and event management system, which will allow soci
 
 ***
 ## Functional Requirements
--**User Registration and Login**
+- **User Registration and Login**
    - The system must allow society members and executives to create 
     accounts and log in.
    - The system must allow memeber profiles to be created and managed
    - The System must allow the user to log out
--**User Profile Management**
+- **User Profile Management**
    - The system must support multiple roles (member, executive, administrator) 
    - The system must allow profile management for each member
    - The system must track each individual profile's activity data
    - The system must allow user accounts to be deleted.
--**Event Creation and Selection**
+- **Event Creation and Selection**
    - The system must allow members to choose events to attend, or favourite for later
    - The system must allow executives to create events
    - The system must allow executives to edit events
    - The system must allow executives to delete events
    - The system must allow executives to categorize events by event type
--**Executive/Admin Dashboard**
+- **Executive/Admin Dashboard**
    - The system must allow executives to view member progress and engagement metrics
    - The system must allow executives to monitor membership counts, event capacity and attendance rates
 - **Event library**
